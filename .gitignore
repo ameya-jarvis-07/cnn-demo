@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+face_analysis.sqlite3
+face_analysis.sqlite3-shm
+face_analysis.sqlite3-wal
+datasets/*
+!datasets/.gitkeep
+trained_models/*
+!trained_models/.gitkeep
+assets/generated/*
